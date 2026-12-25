@@ -1,0 +1,677 @@
+{
+ "cadin": {
+  "file": "/models/cadin.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.9,
+  "topY": 4.274,
+  "figBottom": 0.231,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\NA2 and Mercenaries\\CADIN FIRSTSTRIKE DONN T2 Rifle [5489906E].glb",
+  "tris": 50014,
+  "bytes": 1610912
+ },
+ "uma": {
+  "file": "/models/uma.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.35,
+  "topY": 3.847,
+  "figBottom": 0.121,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\NA2 and Mercenaries\\UMA SØRENSEN Camouflage.glb",
+  "tris": 49938,
+  "bytes": 1455076
+ },
+ "jazz": {
+  "file": "/models/jazz.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.15,
+  "topY": 3.4,
+  "figBottom": 0.142,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\NA2 and Mercenaries\\JAZZ SMG, Pitcher, CMines.glb",
+  "tris": 97938,
+  "bytes": 1673068
+ },
+ "qiang": {
+  "file": "/models/qiang.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.4,
+  "topY": 3.656,
+  "figBottom": 0.249,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\Yu Jing\\QIANG GĀO HMG.glb",
+  "tris": 50090,
+  "bytes": 1803548
+ },
+ "billie": {
+  "file": "/models/billie.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 2.3,
+  "topY": 2.345,
+  "figBottom": 0.227,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\NA2 and Mercenaries\\BILLIE Flash, EMines.glb",
+  "tris": 64060,
+  "bytes": 1307060
+ },
+ "agnes": {
+  "file": "/models/agnes.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.35,
+  "topY": 3.347,
+  "figBottom": 0.122,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\NA2 and Mercenaries\\AGNES FERREIRA SMG, Nanopulser.glb",
+  "tris": 49951,
+  "bytes": 1395664
+ },
+ "vaarah": {
+  "file": "/models/vaarah.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.7,
+  "topY": 4.042,
+  "figBottom": 0.036,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\Tohaa\\Sukeul x.glb",
+  "tris": 50033,
+  "bytes": 1878700
+ },
+ "nox_specop": {
+  "file": "/models/nox_specop.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.15,
+  "topY": 3.265,
+  "figBottom": 0.163,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\NA2 and Mercenaries\\NOX Combi+GL.glb",
+  "tris": 49975,
+  "bytes": 1466180
+ },
+ "nox_leader": {
+  "file": "/models/nox_leader.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.35,
+  "topY": 4.484,
+  "figBottom": 0.102,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\NA2 and Mercenaries\\NOX Combi [03F4F359].glb",
+  "tris": 50017,
+  "bytes": 1307760
+ },
+ "nox_hacker": {
+  "file": "/models/nox_hacker.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.05,
+  "topY": 3.131,
+  "figBottom": 0.072,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\NA2 and Mercenaries\\NOX SMG, HD.glb",
+  "tris": 50014,
+  "bytes": 1466356
+ },
+ "cadmus": {
+  "file": "/models/cadmus.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.3,
+  "topY": 3.801,
+  "figBottom": 0.11,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\NA2 and Mercenaries\\CADMUS-SOLDIER Red Fury.glb",
+  "tris": 50015,
+  "bytes": 1399376
+ },
+ "gwailo": {
+  "file": "/models/gwailo.glb",
+  "hide": [
+   "S2_Base_25mm018",
+   "S2_Front_Badge_25mm008"
+  ],
+  "hideThree": [
+   "S2_Base_25mm018",
+   "S2_Front_Badge_25mm008"
+  ],
+  "baseTop": 0.331,
+  "height": 4.0,
+  "topY": 4.485,
+  "figBottom": 0.219,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.0,
+   0.331,
+   -0.0
+  ],
+  "yaw": 90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\Combined Army\\Gwailo HMG.glb",
+  "tris": 48505,
+  "bytes": 1268068
+ },
+ "sheskiin": {
+  "file": "/models/sheskiin.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.0,
+  "topY": 3.114,
+  "figBottom": 0.174,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\NA2 and Mercenaries\\SHESKIIN Red Fury.glb",
+  "tris": 49999,
+  "bytes": 1500456
+ },
+ "valkyrie": {
+  "file": "/models/valkyrie.glb",
+  "hide": [
+   "S2_Base_25mm018",
+   "S2_Front_Badge_25mm008"
+  ],
+  "hideThree": [
+   "S2_Base_25mm018",
+   "S2_Front_Badge_25mm008"
+  ],
+  "baseTop": 0.331,
+  "height": 3.1,
+  "topY": 3.165,
+  "figBottom": 0.159,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.0,
+   0.331,
+   -0.0
+  ],
+  "yaw": 90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\NA2 and Mercenaries\\Valkyrie, Elite Bodyguard M Rf.glb",
+  "tris": 46648,
+  "bytes": 1360188
+ },
+ "taigha": {
+  "file": "/models/taigha.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 2.25,
+  "topY": 2.328,
+  "figBottom": 0.126,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\NA2 and Mercenaries\\TAIGHA AP+Shock CCW [B96FA172].glb",
+  "tris": 49943,
+  "bytes": 1478692
+ },
+ "jayth": {
+  "file": "/models/jayth.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.5,
+  "topY": 3.561,
+  "figBottom": 0.141,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\NA2 and Mercenaries\\JAYTH CUTTHROATS SMG.glb",
+  "tris": 50072,
+  "bytes": 1508476
+ },
+ "charontid": {
+  "file": "/models/charontid.glb",
+  "hide": [
+   "S3_Base_40mm",
+   "S3_Base_Front"
+  ],
+  "hideThree": [
+   "S3_Base_40mm",
+   "S3_Base_Front"
+  ],
+  "baseTop": 0.166,
+  "height": 6.2,
+  "topY": 6.471,
+  "figBottom": 0.041,
+  "baseRadius": 2.0,
+  "baseCenter": [
+   0.0,
+   0.166,
+   -0.0
+  ],
+  "yaw": 90.0,
+  "source": "D:\\3D work\\Characters\\Infinity\\Combined Army\\CHARONTID HMG, MSV3.glb",
+  "tris": 49669,
+  "bytes": 1826320
+ },
+ "rahman": {
+  "file": "/models/rahman.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.3,
+  "topY": 3.352,
+  "figBottom": 0.241,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:/3D work/Characters/Infinity/NA2 and Mercenaries/RAHMAN ROUHANI Doctor+3 SMG, Flash.glb",
+  "tris": 50025,
+  "bytes": 1503016
+ },
+ "trisha": {
+  "file": "/models/trisha.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.2,
+  "topY": 3.226,
+  "figBottom": 0.077,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:/3D work/Characters/Infinity/NA2 and Mercenaries/TRISHA Engineer, Breaker Combi, Nano, EM Mines.glb",
+  "tris": 49972,
+  "bytes": 1526376
+ },
+ "aida": {
+  "file": "/models/aida.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.1,
+  "topY": 3.164,
+  "figBottom": 0.076,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:/3D work/Characters/Infinity/NA2 and Mercenaries/AÏDA SWANSON SMG, Viral Mines.glb",
+  "tris": 50013,
+  "bytes": 1520320
+ },
+ "victor": {
+  "file": "/models/victor.glb",
+  "hide": [
+   "S2_Base_25mm018",
+   "S2_Front_Badge_25mm008"
+  ],
+  "hideThree": [
+   "S2_Base_25mm018",
+   "S2_Front_Badge_25mm008"
+  ],
+  "baseTop": 0.331,
+  "height": 3.4,
+  "topY": 3.394,
+  "figBottom": 0.131,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.0,
+   0.331,
+   -0.0
+  ],
+  "yaw": 90.0,
+  "source": "D:/3D work/Characters/Infinity/NA2 and Mercenaries/VICTOR MESSER BSG, HD.glb",
+  "tris": 75438,
+  "bytes": 1709940
+ },
+ "duquesa": {
+  "file": "/models/duquesa.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 2.1,
+  "topY": 2.123,
+  "figBottom": 0.121,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:/3D work/Characters/Infinity/NA2 and Mercenaries/Trisha's YUDBOT.glb",
+  "tris": 40930,
+  "bytes": 1364344
+ },
+ "gaspar": {
+  "file": "/models/gaspar.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 2.35,
+  "topY": 2.381,
+  "figBottom": 0.256,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -0.2,
+  "source": "D:/3D work/Characters/Infinity/Haqqislam/Nasmat.glb",
+  "tris": 42560,
+  "bytes": 1368376
+ },
+ "seed_embryo": {
+  "file": "/models/seed_embryo.glb",
+  "hide": [
+   "S2_Base_25mm018",
+   "S2_Front_Badge_25mm008"
+  ],
+  "hideThree": [
+   "S2_Base_25mm018",
+   "S2_Front_Badge_25mm008"
+  ],
+  "baseTop": 0.331,
+  "height": 1.8,
+  "topY": 1.788,
+  "figBottom": 0.115,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.0,
+   0.331,
+   -0.0
+  ],
+  "yaw": 90.0,
+  "source": "D:/3D work/Characters/Infinity/Combined Army/SEED-EMBRYO Chest Mines.glb",
+  "tris": 18963,
+  "bytes": 400820
+ },
+ "seed_soldier": {
+  "file": "/models/seed_soldier.glb",
+  "hide": [
+   "1 S2_Front_Badge_25mm008",
+   "2 S2_Base_25mm018"
+  ],
+  "hideThree": [
+   "1_S2_Front_Badge_25mm008",
+   "2_S2_Base_25mm018"
+  ],
+  "baseTop": 0.331,
+  "height": 3.1,
+  "topY": 3.134,
+  "figBottom": 0.089,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.001,
+   0.331,
+   -0.003
+  ],
+  "yaw": -90.0,
+  "source": "D:/3D work/Characters/Infinity/NA2 and Mercenaries/SEED-SOLDIER Combi+GL.glb",
+  "tris": 50000,
+  "bytes": 1546396
+ },
+ "speculo": {
+  "file": "/models/speculo.glb",
+  "hide": [
+   "S2_Base_25mm018",
+   "S2_Front_Badge_25mm008"
+  ],
+  "hideThree": [
+   "S2_Base_25mm018",
+   "S2_Front_Badge_25mm008"
+  ],
+  "baseTop": 0.331,
+  "height": 3.5,
+  "topY": 3.727,
+  "figBottom": 0.267,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.0,
+   0.331,
+   -0.0
+  ],
+  "yaw": 90.0,
+  "source": "D:/3D work/Characters/Infinity/NA2 and Mercenaries/SPECULO KILLER BSG.glb",
+  "tris": 63103,
+  "bytes": 1336316
+ },
+ "caliban": {
+  "file": "/models/caliban.glb",
+  "hide": [
+   "S2_Base_25mm012",
+   "S2_Front_Badge_25mm002"
+  ],
+  "hideThree": [
+   "S2_Base_25mm012",
+   "S2_Front_Badge_25mm002"
+  ],
+  "baseTop": 0.331,
+  "height": 3.3,
+  "topY": 3.661,
+  "figBottom": 0.236,
+  "baseRadius": 1.25,
+  "baseCenter": [
+   0.0,
+   0.331,
+   -0.0
+  ],
+  "yaw": -0.0,
+  "source": "D:/3D work/Characters/Infinity/Combined Army/Caliban SMG.glb",
+  "tris": 46393,
+  "bytes": 1318376
+ }
+}
